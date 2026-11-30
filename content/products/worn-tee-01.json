@@ -1,0 +1,51 @@
+{
+  "slug": "worn-tee-01",
+  "itemNumber": "004",
+  "name": "Worn Tee 01",
+  "drop": "Drop 01",
+  "price": 0,
+  "currency": "EUR",
+  "stripePriceId": "",
+  "colour": "Off-white",
+  "sizes": [
+    {
+      "size": "S",
+      "stock": 1
+    },
+    {
+      "size": "M",
+      "stock": 1
+    },
+    {
+      "size": "L",
+      "stock": 1
+    },
+    {
+      "size": "XL",
+      "stock": 1
+    }
+  ],
+  "description": "PLACEHOLDER. T-shirt, washed for a broken-in hand. Straight body, slightly dropped shoulder. No graphics.",
+  "details": [
+    "Fabric: to confirm",
+    "Regular fit"
+  ],
+  "care": [
+    "To confirm"
+  ],
+  "images": [
+    {
+      "src": "/images/products/worn-tee-01/01.jpg",
+      "alt": "Placeholder: Off-white tee, front"
+    },
+    {
+      "src": "/images/products/worn-tee-01/02.jpg",
+      "alt": "Placeholder: Off-white tee, back"
+    },
+    {
+      "src": "/images/products/worn-tee-01/03.jpg",
+      "alt": "Placeholder: Close-up of the washed cotton"
+    }
+  ],
+  "published": false
+}

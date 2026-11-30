@@ -1,0 +1,51 @@
+{
+  "slug": "archive-hoodie",
+  "itemNumber": "003",
+  "name": "Archive Hoodie",
+  "drop": "Drop 01",
+  "price": 0,
+  "currency": "EUR",
+  "stripePriceId": "",
+  "colour": "Washed olive",
+  "sizes": [
+    {
+      "size": "S",
+      "stock": 1
+    },
+    {
+      "size": "M",
+      "stock": 1
+    },
+    {
+      "size": "L",
+      "stock": 1
+    },
+    {
+      "size": "XL",
+      "stock": 1
+    }
+  ],
+  "description": "PLACEHOLDER. Heavy hoodie, washed and lightly distressed at the cuffs and hem. Relaxed shoulder.",
+  "details": [
+    "Fabric: to confirm",
+    "Relaxed fit"
+  ],
+  "care": [
+    "To confirm"
+  ],
+  "images": [
+    {
+      "src": "/images/products/archive-hoodie/01.jpg",
+      "alt": "Placeholder: Washed olive hoodie, front"
+    },
+    {
+      "src": "/images/products/archive-hoodie/02.jpg",
+      "alt": "Placeholder: Washed olive hoodie, back"
+    },
+    {
+      "src": "/images/products/archive-hoodie/03.jpg",
+      "alt": "Placeholder: Close-up of the front pocket"
+    }
+  ],
+  "published": false
+}

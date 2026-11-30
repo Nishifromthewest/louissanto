@@ -1,0 +1,52 @@
+{
+  "slug": "archive-camo-sweatpant",
+  "itemNumber": "001",
+  "name": "Archive Camo Sweatpant",
+  "drop": "Drop 01",
+  "price": 0,
+  "currency": "EUR",
+  "stripePriceId": "",
+  "colour": "Washed camo",
+  "sizes": [
+    {
+      "size": "S",
+      "stock": 1
+    },
+    {
+      "size": "M",
+      "stock": 1
+    },
+    {
+      "size": "L",
+      "stock": 1
+    },
+    {
+      "size": "XL",
+      "stock": 1
+    }
+  ],
+  "description": "PLACEHOLDER. Camo sweatpant, washed for a worn-in feel. White distressing worked by hand, so no two pairs are the same. Relaxed through the leg.",
+  "details": [
+    "Fabric: to confirm",
+    "Relaxed fit",
+    "Hand-distressed, each piece slightly different"
+  ],
+  "care": [
+    "To confirm"
+  ],
+  "images": [
+    {
+      "src": "/images/products/archive-camo-sweatpant/01.jpg",
+      "alt": "Placeholder: Camo sweatpant, front, with white hand-distressing"
+    },
+    {
+      "src": "/images/products/archive-camo-sweatpant/02.jpg",
+      "alt": "Placeholder: Camo sweatpant, back"
+    },
+    {
+      "src": "/images/products/archive-camo-sweatpant/03.jpg",
+      "alt": "Placeholder: Close-up of the white distressing on the camo fabric"
+    }
+  ],
+  "published": false
+}

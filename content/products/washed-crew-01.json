@@ -1,0 +1,51 @@
+{
+  "slug": "washed-crew-01",
+  "itemNumber": "002",
+  "name": "Washed Crew 01",
+  "drop": "Drop 01",
+  "price": 0,
+  "currency": "EUR",
+  "stripePriceId": "",
+  "colour": "Faded black",
+  "sizes": [
+    {
+      "size": "S",
+      "stock": 1
+    },
+    {
+      "size": "M",
+      "stock": 1
+    },
+    {
+      "size": "L",
+      "stock": 1
+    },
+    {
+      "size": "XL",
+      "stock": 1
+    }
+  ],
+  "description": "PLACEHOLDER. Crewneck sweatshirt, garment-dyed and washed until soft. Slightly boxy body, ribbed cuffs and hem.",
+  "details": [
+    "Fabric: to confirm",
+    "Boxy fit"
+  ],
+  "care": [
+    "To confirm"
+  ],
+  "images": [
+    {
+      "src": "/images/products/washed-crew-01/01.jpg",
+      "alt": "Placeholder: Faded black crewneck, front"
+    },
+    {
+      "src": "/images/products/washed-crew-01/02.jpg",
+      "alt": "Placeholder: Faded black crewneck, back"
+    },
+    {
+      "src": "/images/products/washed-crew-01/03.jpg",
+      "alt": "Placeholder: Close-up of the washed fabric and neck rib"
+    }
+  ],
+  "published": false
+}

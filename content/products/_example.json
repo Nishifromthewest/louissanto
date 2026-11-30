@@ -1,0 +1,21 @@
+{
+  "slug": "archive-camo-sweatpant",
+  "itemNumber": "001",
+  "name": "Archive Camo Sweatpant",
+  "drop": "Drop 01",
+  "price": 0,
+  "currency": "EUR",
+  "stripePriceId": "",
+  "colour": "Washed camo",
+  "sizes": [
+    { "size": "S", "stock": 0 },
+    { "size": "M", "stock": 0 },
+    { "size": "L", "stock": 0 },
+    { "size": "XL", "stock": 0 }
+  ],
+  "description": "EXAMPLE ONLY. Camo fleece sweatpant with white hand-distressing. Relaxed fit, washed for a worn-in feel.",
+  "details": ["Fabric: to confirm", "Relaxed fit", "Hand-distressed, each piece slightly different"],
+  "care": ["Wash cold, inside out", "Do not tumble dry"],
+  "images": [],
+  "published": false
+}
